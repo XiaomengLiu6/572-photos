@@ -34,7 +34,7 @@ The final video can also be reproduced locally by running the MATLAB script as d
 
 The input video and tracking data are hosted in the [Final Project folder](https://github.com/XiaomengLiu6/572-photos/tree/main/Final%20Project) of the GitHub repository. The script automatically downloads these files if they are not already present in the MATLAB current folder.
 
-The processed video (`MagicPainting_Spring_V2.mp4`) is not included in the repository. It is generated locally when the MATLAB script is executed.
+The processed video (`MagicPainting_Spring.mp4`) is not included in the repository. It is generated locally when the MATLAB script is executed.
 
 ## Requirements
 
@@ -56,7 +56,7 @@ The processed video (`MagicPainting_Spring_V2.mp4`) is not included in the repos
    ```
 
 5. The script downloads the original video if needed, displays the initial circle detection and sample-frame filtering experiments, and downloads and loads the saved ellipse tracking data.
-6. The processed video is generated as `MagicPainting_Spring_V2.mp4` in the MATLAB Current Folder. The script opens the result using `implay`.
+6. The processed video is generated as `MagicPainting_Spring.mp4` in the MATLAB Current Folder. The script opens the result using `implay`.
 
 To replay the output later:
 
