@@ -19,7 +19,7 @@ The input is a 13.51-second outdoor video recorded with a stationary camera. The
 
 The final processed video will be available on YouTube rather than stored in this GitHub repository.
 
-**YouTube link:** [Watch the final Magic Painting Window video]([INSERT_YOUTUBE_LINK_HERE](https://youtube.com/shorts/VlEaj79VLgw?feature=share))
+**YouTube link:** [Watch the final Magic Painting Window video]([(https://youtube.com/shorts/VlEaj79VLgw?feature=share)])
 
 The final video can also be reproduced locally by running the MATLAB script as described below.
 
